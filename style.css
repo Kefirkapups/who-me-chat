@@ -1,0 +1,20 @@
+body { margin: 0; background: #000; color: #fff; font-family: sans-serif; overflow: hidden; }
+.view { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.hidden { display: none !important; }
+
+.main-button { background: #007bff; color: white; border: none; padding: 15px 40px; border-radius: 30px; font-size: 18px; cursor: pointer; }
+.content { text-align: center; }
+
+#messages { flex: 1; width: 100%; max-width: 600px; overflow-y: auto; display: flex; flex-direction: column; padding: 20px; box-sizing: border-box; }
+.msg { margin-bottom: 10px; padding: 10px 15px; border-radius: 15px; max-width: 80%; }
+.my { align-self: flex-end; background: #fff; color: #000; } /* Твои — Белые */
+.their { align-self: flex-start; background: #007bff; color: #fff; } /* Чужие — Синие */
+.sys { align-self: center; color: #555; font-size: 12px; }
+
+.input-row { width: 100%; max-width: 600px; display: flex; padding: 10px; box-sizing: border-box; }
+#input-msg { flex: 1; padding: 10px; border-radius: 20px; border: none; outline: none; }
+#btn-send { margin-left: 10px; background: #007bff; border: none; color: #fff; border-radius: 50%; width: 40px; cursor: pointer; }
+
+.header { width: 100%; display: flex; justify-content: center; padding: 10px; }
+.danger-button { background: #ff4d4d; border: none; color: white; padding: 10px 20px; border-radius: 10px; cursor: pointer; }
+.menu-button { background: #28a745; border: none; color: white; padding: 10px 20px; border-radius: 10px; cursor: pointer; }

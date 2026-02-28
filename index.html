@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Who.me Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="view-menu" class="view">
+        <div class="top-settings">
+            <select><option>🇷🇺 Русский регион</option></select>
+        </div>
+        <div class="content">
+            <h1>Who.me</h1>
+            <button id="btn-start" class="main-button">Начать чат</button>
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p>Ищем собеседника...</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="view-chat" class="view hidden">
+        <div class="header">
+            <button id="btn-stop" class="danger-button">End Chat</button>
+            <button id="btn-back" class="menu-button hidden">In Menu</button>
+        </div>
+        <div id="messages"></div>
+        <div class="input-row">
+            <input type="text" id="input-msg" placeholder="Сообщение..." autocomplete="off">
+            <button id="btn-send">➡</button>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
